@@ -71,6 +71,7 @@ The tests use a scripted model, so they run without keys or network access. They
 
 ## Safety rules for this repository
 
+
 - Keys live only in `.env`. Never commit `.env`. If a key is ever committed, rotate it at the provider.
 - Synthetic or public data only. Never real customer, NTI or VOIS data.
 - Tools get the narrowest access they need. Anything that sends, deletes or changes records needs human approval.
